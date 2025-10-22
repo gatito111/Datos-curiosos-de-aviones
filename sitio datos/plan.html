@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Planes de suscripcion</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <style>
+      body{
+        font-family: Arial, sans-serif;
+        background-image: url('fondo.png');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center center;
+        margin: 0;
+        padding: 20px;
+        text-align: center;
+      }
+
+      li {
+        list-style-type: square;
+        padding: 6px 0;
+      }
+
+      section {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      h1, p.texto-fondo {
+        color: #ffffff;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+      }
+
+      button {
+        background: #ffffff;
+        color: #2b2b2b;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        box-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+      }
+
+      .tarjeta {
+        background: #aacef7;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.082);
+        padding: 24px;
+        max-width: 300px;
+        margin: 20px auto;
+        text-align: center;
+        
+      }
+
+      .tarjeta h2 {
+        margin-top: 0;
+      }
+
+      .tarjeta button {
+        background: #ffffffd3;
+        color: #2b2b2b;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      #nav-bar {
+        margin-bottom: 30px;
+        border-radius: 5px;
+        width:95%;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary" id="nav-bar">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="index.html">Aviones curiosos</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="plan.html">Planes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pauta.html">Pautas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Características (read.me)</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Próximamente</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <h1>Planes de suscripción</h1>
+      <p class="texto-fondo">Elige el plan que mejor se adapte a tus necesidades.</p>
+      <section>
+        <div class="tarjeta">
+          <h2>Plan free</h2>
+          <p>Acceso limitado a todos los recursos.</p>
+          <ul>
+            <li>Soporte 6/7</li>
+            <li>menor cantidad de anuncios en un 30%</li>
+            <li>Acceso a contenido comun</li>
+          </ul>
+          <button>¡Registrate ahora!</button>
+        </div>
+        <div class="tarjeta">
+          <h2>Plan basico</h2>
+          <p>Acceso limitado a todos los recursos.</p>
+          <ul>
+            <li>Soporte 13/7</li>
+            <li>menor cantidad de anuncios en un 70%</li>
+            <li>Acceso a contenido basico</li>
+          </ul>
+          <button>¡Suscríbete ahora!</button>
+        </div>
+        <div class="tarjeta">
+          <h2>Plan Premium</h2>
+          <p>Acceso ilimitado a todos los recursos.</p>
+          <ul>
+            <li>Soporte 24/7</li>
+            <li>Actualizaciones gratuitas</li>
+            <li>Acceso exclusivo a contenido</li>
+            <li>Menor cantidad de anuncios en un 98%</li>
+          </ul>
+          <button>¡Suscríbete ahora!</button>
+        </div>
+      </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+  </body>
+</html>

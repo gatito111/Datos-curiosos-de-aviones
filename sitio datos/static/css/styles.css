@@ -1,0 +1,264 @@
+body {
+    background-image: url("/static/images/24588-aviones_de_combate-3840x2160.jpg");
+    background-size: 100% auto;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: scroll;
+    margin: 0;
+}
+
+main {
+    display: flex;
+    flex: auto;
+}
+
+article {
+    flex: 2;
+    overflow-y: auto;
+}
+aside {
+    flex: 1;
+    overflow-y: auto;
+}
+
+h3.main_text {
+  color:rgb(255, 255, 255);
+}
+
+h1.header {
+  color: #00d3eb;
+  padding-left: 50px;
+  padding-bottom: 200px;
+  padding-top: 200px;
+  max-width: 900px;
+  font-size: 55px;
+}
+
+.bienvenido {
+  color: #080c00ec;
+  padding: 20px;
+  max-width: 900px;
+  font-size: 35px;
+  text-align: center;
+}
+
+.registros {
+  background-color: #00d4ecf3;
+  color: #000000;
+  padding: 16px;
+  max-width: 900px;
+  font-size: 20px;
+  margin: 35px;
+  border-radius: 13px;
+  box-shadow: 0 12 19px rgba(0, 0, 0, 0.815);
+  align-items: center;
+}
+
+.body_pauta {
+    margin: 0;
+    background-image: url("/static/images/fondo_pautas.jpg"); /* Ruta relativa a la ubicación del archivo CSS */
+    background-size: 1400px;
+    background-repeat: no-repeat;      /* Para que no se repita */
+    background-position: top center;/* Centrada */  
+    background-attachment: scroll;  
+}
+
+.main_text {
+  background-color: #00d5ec;
+  padding: 16px;
+  margin: 35px;
+  font-size: 20px;
+  color: rgb(0, 0, 0);
+  border-radius: 13px;
+  max-width: 1240px;
+  margin-left: 1000px;
+}
+
+.accordion {
+  margin: 25px;
+  max-width: 3300px;
+}
+
+.contenedor-acordeon {
+  max-width: 3300px;      
+  margin: 20px auto;     
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.accordion-button {
+  background-color: rgba(169, 223, 236, 0.808);
+  box-shadow: 0 7 10px rgba(0, 0, 0, 0.767);
+}
+
+.maintext {
+  color: rgba(0, 0, 0, 0.829);
+  margin: 25px;
+  max-width: 3300px;
+  font-size: 20px;
+  background-color: rgb(142, 255, 212);
+  border-radius: 13px;
+  padding: 8px;
+  box-shadow: 0 7 10px rgba(0, 0, 0, 0.781);
+  margin-left:60px;
+}
+
+.img_pauta{
+  position:sticky;
+  top: 270px;
+  max-width: 320px;
+  width:auto;
+  height: 500px;
+  margin-left: 120px;
+  border-radius: 20px;
+  box-shadow: 0 7 10px rgba(0, 0, 0, 0.781);
+}
+
+/* Alert superpuesta */
+.alert-superpuesta {
+  position: fixed;
+  bottom: 40px;
+  left: 40px;
+  z-index: 9999;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.2);
+  opacity: 0;
+  transform: translateX(0);
+  transition: opacity 1s, transform 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.alert-superpuesta.mostrar {
+  opacity: 1;
+  transform: translateX(60px);
+}
+
+#mas_datos {
+  display: inline-block;
+  margin-left: 55px;
+  margin-top: 0px;
+  margin-bottom: 20px;
+  padding: 10px 10px;
+  background-color: #00d4ecf3;
+  color: #000000;
+  text-decoration: none;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: background-color 0.3s, box-shadow 0.3s;
+  width: 200px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 400;
+}
+
+
+@media (min-width: 1220px) and (max-width: 2560px) {
+    main {
+        flex-direction: column;
+    }
+    main {
+      flex-direction: row;
+    }
+    aside {
+      width: auto;
+      height: auto;
+      margin-left: auto ; /* empuja el aside al extremo derecho */
+      margin-right: 10px;
+    }
+    }
+    h1.header {
+        font-size: 36px;
+        max-width: 45%;
+        padding: 20px;
+        padding-bottom: 100px;
+        padding-top: 100px;
+        max-width: 100%;
+        text-align: center;
+    }
+    .img_pauta{
+      position:relative;
+      top: 0px;
+      max-width: 90%;
+      height: auto;
+      margin-left: 0px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    .main_text {
+      margin-left: 4.5%;
+      max-width: 90%;
+    }
+    .alert-superpuesta.mostrar {
+      transform: translateX(20px);
+    }
+    #mas_datos {
+      display: inline-block;
+      margin-left: 55px;
+      margin-top: 0px;
+      margin-bottom: 20px;
+      padding: 10px 10px;
+      width: auto;
+      font-size: 16px;
+    }
+
+
+@media (max-width: 1200px) {
+    /* hacer que el fondo se adapte al ancho en pantallas < 1920px */
+    body {
+        background-image: url("/static/images/24588-aviones_de_combate-3840x2160.jpg"), #777777;
+        background-size: 100% auto;
+        background-repeat: no-repeat;
+        background-position: center top;
+        background-attachment: scroll;
+    margin: 0;
+    }
+
+    /* si usas .body_pauta en otras páginas (pauta.html) */
+    .body_pauta {
+        background-size: cover;
+        background-position: center center;
+    }
+
+    main {
+        flex-direction: column;
+    }
+    article, aside {
+        flex: none;
+        width: 100%;
+        height: auto;
+        max-width:70%;
+    }
+    h1.header {
+        font-size:auto;
+        max-width: 45%;
+        padding: 20px;
+        padding-bottom: 100px;
+        padding-top: 100px;
+        max-width: 100%;
+        text-align: center;
+    }
+    .img_pauta{
+      position:relative;
+      top: 0px;
+      max-width: 90%;
+      height: auto;
+      margin-left: 0px;
+      margin-top: 20px;
+      margin-bottom: 20px;
+    }
+    .main_text {
+      margin-left: 4.5%;
+      max-width: 90%;
+    }
+    .alert-superpuesta.mostrar {
+      transform: translateX(20px);
+    }
+    #mas_datos {
+      display: inline-block;
+      margin-left: 20px;
+      margin-top: 0px;
+      margin-bottom: 20px;
+      padding: 10px 10px;
+      width: auto;
+      font-size: 16px;
+    }
+}

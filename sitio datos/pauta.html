@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Pautas registro</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/css/styles.css">
+  </head>
+  <body class="body_pauta">
+    <header>
+      <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="/index.html">Aviones curiosos</a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="/index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/plan.html">Planes</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="/pauta.html">Pautas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Características (read.me)</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link disabled" aria-disabled="true">Proximamente</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <h1 class="bienvenido">Hola, Bienvenido a nuestro sitio de pautas, si quieres poner un anuncio en la pagina registrate abajo</h1>
+    <article class="registros">
+        <strong>Recuerda que al registrarte aceptas nuestras politicas de privacidad y terminos y condiciones</strong>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <div class="mb-3">
+        <label for="exampleFormControlInput1" class="form-label">Escribe tu Email</label>
+            <input type="email" class="form-control" id="exampleFormControlInput1" placeholder="ejemplo@gmail.com">
+        </div>
+        <div class="mb-3">
+            <label for="exampleFormControlTextarea1" class="form-label">Escribe sobre tu anuncio</label>
+            <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
+        </div>
+        <!-- Cambia el botón -->
+        <button id="btn-registrarse" type="button" class="btn btn-primary btn-lg">Registrarse</button>
+    </article>
+    <!-- Alert superpuesta y oculta -->
+    <div id="alerta-exito" class="alert alert-success alert-superpuesta d-none" role="alert">
+      <h4 class="alert-heading">¡Registro exitoso!</h4>
+      <p>Tu pauta se ha registrado correctamente.</p>
+    </div>
+    <script>
+      document.getElementById('btn-registrarse').onclick = function() {
+        var email = document.getElementById('exampleFormControlInput1').value;
+        var alerta = document.getElementById('alerta-exito');
+        var emailValido = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+        if (emailValido) {
+          alerta.classList.remove('d-none');
+          // Espera un momento antes de agregar la clase 'mostrar'
+          setTimeout(function() {
+            alerta.classList.add('mostrar');
+          }, 10);
+          setTimeout(function() {
+            alerta.classList.remove('mostrar');
+            setTimeout(function() {
+              alerta.classList.add('d-none');
+            }, 1200); // Espera a que termine la transición de salida
+          }, 7000);
+        } else {
+          alert("Por favor ingresa un correo electrónico válido.");
+        }
+      };
+    </script>
+    </body>
+</html>
